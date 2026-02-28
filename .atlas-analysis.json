@@ -1,0 +1,157 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "ArduRoomba",
+  "projectDescription": "Arduino library for controlling iRobot Roomba robots with WiFi and Bluetooth support",
+  "theme": "aspen",
+  "primaryColor": "#00979D",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart",
+              "hardware-setup"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/configuration",
+              "concepts/serial-communication"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/basic-movement",
+              "guides/sensor-reading",
+              "guides/led-sound-control",
+              "guides/movement-sequences",
+              "guides/safety-features"
+            ]
+          },
+          {
+            "group": "Platform Support",
+            "pages": [
+              "platforms/overview",
+              "platforms/arduino-uno-mega",
+              "platforms/uno-r4-wifi",
+              "platforms/esp32",
+              "platforms/esp8266"
+            ]
+          },
+          {
+            "group": "Extensions",
+            "pages": [
+              "extensions/wifi-control",
+              "extensions/bluetooth-control",
+              "extensions/web-interface"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Classes",
+            "pages": [
+              "api/arduroomba",
+              "api/roomba-config",
+              "api/roomba-movement",
+              "api/roomba-sensors",
+              "api/roomba-actuators",
+              "api/roomba-serial"
+            ]
+          },
+          {
+            "group": "Data Structures",
+            "pages": [
+              "api/sensor-data",
+              "api/movement-command",
+              "api/song-note"
+            ]
+          },
+          {
+            "group": "Extension Classes",
+            "pages": [
+              "api/wifi-esp32",
+              "api/wifi-esp8266",
+              "api/wifi-unor4",
+              "api/ble-control"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/roomba-sequence"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Examples",
+        "groups": [
+          {
+            "group": "Basic Examples",
+            "pages": [
+              "examples/basic-movement",
+              "examples/advanced-movement",
+              "examples/sensor-reading",
+              "examples/simple-control"
+            ]
+          },
+          {
+            "group": "WiFi Examples",
+            "pages": [
+              "examples/wifi-esp32",
+              "examples/wifi-esp8266",
+              "examples/wifi-unor4"
+            ]
+          },
+          {
+            "group": "Bluetooth Examples",
+            "pages": [
+              "examples/ble-esp32",
+              "examples/ble-unor4"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Complete iRobot Open Interface protocol implementation",
+    "Modular architecture with separate movement, sensor, and actuator components",
+    "WiFi control with responsive web interface for ESP32, ESP8266, and Uno R4",
+    "Bluetooth LE support for wireless control",
+    "Fluent API for complex movement sequences",
+    "Structured sensor data with convenient access methods",
+    "Built-in safety features including battery monitoring and obstacle detection",
+    "Support for Arduino Uno/Mega, Uno R4 WiFi, ESP32, and ESP8266"
+  ],
+  "publicApiSurface": [
+    "ArduRoomba (main class)",
+    "RoombaConfig (configuration)",
+    "RoombaMovement (movement control)",
+    "RoombaSensors (sensor reading)",
+    "RoombaActuators (LED, motor, sound control)",
+    "RoombaSerial (serial communication abstraction)",
+    "RoombaSequence (movement sequences)",
+    "ArduRoombaESP32WiFi (ESP32 WiFi extension)",
+    "ArduRoombaESP8266WiFi (ESP8266 WiFi extension)",
+    "ArduRoombaWiFiS3 (Uno R4 WiFi extension)",
+    "ArduRoombaBLE (Bluetooth LE extension)",
+    "BumperData, CliffData, WallData, BatteryData (sensor structures)",
+    "MovementCommand (movement structure)",
+    "SongNote (sound structure)"
+  ]
+}
